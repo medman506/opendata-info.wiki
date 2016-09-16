@@ -1,5 +1,3 @@
-# Links and Interesting Reads
-
 ## General
 * [Open Knowledge International](https://okfn.org/):  
   One of the biggest organisations of the Open movement. General Information about the Open movement, Open Data, as well as projects  and other resources regarding Open Data can be found here.
